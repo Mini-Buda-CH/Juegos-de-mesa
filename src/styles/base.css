@@ -1,0 +1,64 @@
+/* Reinicio */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+img,
+svg {
+  display: block;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+/* Página */
+body {
+  min-height: 100dvh;
+  background-color: var(--color-obsidian);
+  background-image: radial-gradient(120% 480px at 50% -80px, var(--glow-iris), transparent 70%);
+  background-repeat: no-repeat;
+  color: var(--color-cloud);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  width: min(100% - var(--space-32), var(--page-width));
+  margin-inline: auto;
+  padding-block: var(--space-48) var(--space-80);
+}
+
+/* Foco visible */
+:focus-visible {
+  outline: 2px solid var(--color-pale-iris);
+  outline-offset: 3px;
+}
+
+/* Menos movimiento */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
